@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Digital World Holdings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">Digital World Holdings</div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            &#9776;
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </header>
+
+    <section class="hero">
+        <h1>Connecting Students With Safe, Affordable Housing</h1>
+    </section>
+
+    <section class="container">
+        <h2>About Us</h2>
+        <p>
+            We are a South African tech startup founded in 2025.  
+            Our mission is to bridge the gap between students and landlords,  
+            making the search and application process transparent and stress-free.
+        </p>
+
+        <h2>Purpose</h2>
+        <p>
+            Our platform empowers students to find verified rentals quickly,  
+            while giving landlords an easy way to showcase properties,  
+            manage applications, and communicate securely.
+        </p>
+
+        <h2>Services</h2>
+
+        <div class="services-section">
+            <h3>For Students</h3>
+            <ul>
+                <li>Browse & filter rentals by location, price, and amenities.</li>
+                <li>Apply instantly — upload documents and track applications.</li>
+                <li>Communicate safely through our built-in messaging system.</li>
+                <li>Optional escrow protection for deposits.</li>
+            </ul>
+        </div>
+
+        <div class="services-section">
+            <h3>For Landlords</h3>
+            <ul>
+                <li>Create listings with photos, descriptions, and availability.</li>
+                <li>Screen applications and manage tenant reviews.</li>
+                <li>Track payments, leases, and maintenance requests.</li>
+                <li>Boost visibility with promoted listings.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Digital World Holdings • All Rights Reserved</p>
+    </footer>
+
+    <script>
+        const menu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelector('.nav-links');
+
+        menu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
